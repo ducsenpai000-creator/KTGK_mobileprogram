@@ -1,0 +1,40 @@
+# ===== Bi mat / cau hinh cuc bo (KHONG day len) =====
+.env
+.env.*
+!.env.example
+!.env.production
+*.db
+*.sqlite3
+
+# ===== Moi truong, build, cache =====
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.dart_tool/
+.gradle/
+build/
+.idea/
+*.iml
+local.properties
+.flutter-plugins*
+.packages
+
+# Ban build web nhung trong backend (sinh lai bang `npm run build`)
+src/full-stack-fastapi-template-0.12.0/backend/app/frontend/
+
+# ===== File tam / noi bo =====
+~$*
+full-stack-fastapi.zip
+ANTI_TODO.md
+ANTI_PROMPT.md
+*.log
+
+# SVG xuat cho Figma (da nam tren Figma; chua anh base64 lam GitHub bao nham token)
+design/figma_svg/
+design/figma_svg_web/
+design/
+report_assets/
+scripts/
+Đề thi giữa kỳ v3.pdf
